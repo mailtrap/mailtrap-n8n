@@ -1,0 +1,19 @@
+tsconfig.json
+  s_1c1731f519c429::t_936fda1bfbb19a 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b4e0b0d34ea4cec028ad75b19a2b772c62e73b15",
+  "prompts": {},
+  "sessions": {
+    "s_1c1731f519c429": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "781b40e8-7d9f-473d-bc5f-2196ece79418",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Maciej Walusiak <maciej.walusiak@railsware.com>"
+    }
+  }
+}
