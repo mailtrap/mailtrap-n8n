@@ -12,10 +12,10 @@
     "build": "tsc && gulp build:icons",
     "dev": "tsc --watch",
     "format": "prettier nodes --write",
-    "lint": "eslint nodes package.json --ext .ts",
+    "lint": "eslint nodes package.json",
     "lintfix": "eslint nodes package.json --fix",
     "test": "jest",
-    "prepublishOnly": "npm run build && npm run lint -- -c .eslintrc.prepublish.js"
+    "prepublishOnly": "npm run build && npm run lint -- -c eslint.config.prepublish.js"
   },
   "keywords": [
     "n8n",
