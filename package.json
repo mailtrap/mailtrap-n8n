@@ -12,10 +12,10 @@
     "build": "tsc && gulp build:icons",
     "dev": "tsc --watch",
     "format": "prettier nodes --write",
-    "lint": "eslint nodes package.json --ext .ts",
+    "lint": "eslint nodes package.json",
     "lintfix": "eslint nodes package.json --fix",
     "test": "jest",
-    "prepublishOnly": "npm run build && npm run lint -- -c .eslintrc.prepublish.js"
+    "prepublishOnly": "npm run build && npm run lint -- -c eslint.config.prepublish.js"
   },
   "keywords": [
     "n8n",
@@ -48,7 +48,7 @@
   "devDependencies": {
     "@types/lodash": "^4.17.16",
     "@typescript-eslint/parser": "~8.74.0",
-    "eslint": "^8.57.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-n8n-nodes-base": "^2.0.0",
     "gulp": "^5.0.0",
     "n8n-workflow": "~3.4.1",
