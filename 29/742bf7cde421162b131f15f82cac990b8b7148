@@ -1,0 +1,25 @@
+package.json
+  s_11825b13ac046a::t_d6f0de176bd5df 15,18
+eslint.config.prepublish.js
+  s_11825b13ac046a::t_d6f0de176bd5df 1-12
+eslint.config.js
+  s_11825b13ac046a::t_d6f0de176bd5df 1-50
+pnpm-lock.yaml
+  s_11825b13ac046a::t_4867c89ce5d44f 7-9,19,22,25,31,1490,1492,1497,1500,1615,1619,1621-1622,1628,1632,1637,1641,1668,1670,1674-1675,1683,1685,1689,1698,1700,1703-1704,1725,1727,1789,1791,1793,1941,2001,2003,2005,2027,2029,2031,2041,2156,2322,2324-2325,2506,2515
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "29742bf7cde421162b131f15f82cac990b8b7148",
+  "prompts": {},
+  "sessions": {
+    "s_11825b13ac046a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "815e4023-1fc3-4fa2-85c4-79c358902c02",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Maciej Walusiak <maciej.walusiak@railsware.com>"
+    }
+  }
+}
