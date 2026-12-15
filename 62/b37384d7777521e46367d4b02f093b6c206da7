@@ -1,0 +1,19 @@
+.tool-versions
+  s_8c3150e739747e::t_036043b769d320 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "62b37384d7777521e46367d4b02f093b6c206da7",
+  "prompts": {},
+  "sessions": {
+    "s_8c3150e739747e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f538ee23-a3ac-4e27-bfd7-782132cad0c0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Igor Dobryn <igor.dobryn@railsware.com>"
+    }
+  }
+}
