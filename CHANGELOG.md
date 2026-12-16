@@ -1,3 +1,26 @@
+## [1.1.8] - 2026-12-16
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Changes
+* Build and lint pull requests in CI by @izikaj in https://github.com/mailtrap/mailtrap-n8n/pull/26
+### Dependencies
+* Bump the actions group with 3 updates by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/30
+* Bump eslint-plugin-n8n-nodes-base from 1.16.7 to 2.0.0 by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/28
+* Bump @typescript-eslint/parser from 8.32.1 to 8.73.0 in the minor-and-patch group by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/27
+* Bump typescript from 5.8.3 to 6.0.3 by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/33
+* Bump n8n-workflow from 2.47.2 to 3.4.1 by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/32
+* Bump @typescript-eslint/parser from 8.73.0 to 8.74.0 in the minor-and-patch group by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/31
+* Bump cross-spawn from 7.0.6 to 7.1.2 in the security group across 1 directory by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/34
+* Bump the minor-and-patch group with 3 updates by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/35
+* Bump eslint from 8.57.1 to 10.16.0 by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/36
+
+## New Contributors
+* @izikaj made their first contribution in https://github.com/mailtrap/mailtrap-n8n/pull/26
+
+**Full Changelog**: https://github.com/mailtrap/mailtrap-n8n/compare/v1.1.7...v1.1.8
+
 ## [1.1.7] - 2026-11-16
 
 ## What's Changed
