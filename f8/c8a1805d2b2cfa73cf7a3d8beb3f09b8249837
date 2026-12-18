@@ -1,0 +1,21 @@
+pnpm-workspace.yaml
+  s_56bd35257d0f08::t_c862231f4d3b6e 1-2
+pnpm-lock.yaml
+  s_56bd35257d0f08::t_89fa5dfbe43d3b 7-9,19,22,25,31,1490,1492,1497,1500,1615,1619,1621-1622,1628,1632,1637,1641,1668,1670,1674-1675,1683,1685,1689,1698,1700,1703-1704,1725,1727,1789,1791,1793,1941,2001,2003,2005,2027,2029,2031,2041,2156,2322,2324-2325,2506,2515
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f8c8a1805d2b2cfa73cf7a3d8beb3f09b8249837",
+  "prompts": {},
+  "sessions": {
+    "s_56bd35257d0f08": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4d2fffb3-a76e-47b1-9091-5f81a5ac4188",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Igor Dobryn <igor.dobryn@railsware.com>"
+    }
+  }
+}
