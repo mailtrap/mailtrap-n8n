@@ -1,3 +1,14 @@
+## [1.1.9] - 2026-12-22
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Dependencies
+* Bump the minor-and-patch group with 2 updates by @dependabot[bot] in https://github.com/mailtrap/mailtrap-n8n/pull/38
+
+
+**Full Changelog**: https://github.com/mailtrap/mailtrap-n8n/compare/v1.1.8...v1.1.9
+
 ## [1.1.8] - 2026-12-16
 
 <!-- Release notes generated using configuration in .github/release.yml at main -->
